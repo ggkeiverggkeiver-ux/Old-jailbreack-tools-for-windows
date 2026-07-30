@@ -1,2 +1,2 @@
-# Старые-инструменты-для-джейлбрейка-для-Windows
-Архив старых приложений | Защищенное цифровое хранилище устаревших инструментов для джейлбрейка и заброшенного программного обеспечения для iOS (TaiG, Pangu и др.). Сохранено для исторических исследований.
+# Herramientas de jailbreak antiguas para Windows
+Archivo de aplicaciones antiguas | Un repositorio digital seguro de herramientas de jailbreak obsoletas y software de iOS abandonado (TaiG, Pangu, etc.). Preservado para fines de investigación histórica.
